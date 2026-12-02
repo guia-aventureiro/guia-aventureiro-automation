@@ -108,7 +108,7 @@ npm run e2e:android:quick
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\run-e2e-android.ps1 \
-  -ApiUrl "https://guia-aventureiro-api-new.onrender.com" \
+  -ApiUrl "https://guia-aventureiro-backend.onrender.com" \
   -AdbSerial "192.168.0.6:45589" \
   -AppPackage "com.guiaaventureiro.app" \
   -SkipBuild -SkipInstall
